@@ -1,16 +1,16 @@
 Welcome to the sqlboa wiki!
 
-# General Usage
+## General Usage
 
-## Adding a connection
+### Adding a connection
 
-## Selecting the active connection
+### Selecting the active connection
 
-## Running a single statement
+### Running a single statement
 
-## Running a sheet as a script
+### Running a sheet as a script
 
-## Naming a result
+### Naming a result
 
-## Using parameters
+### Using parameters
 
