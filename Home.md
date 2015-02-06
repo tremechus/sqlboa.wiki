@@ -1,7 +1,3 @@
-Welcome to the sqlboa wiki!
-
-## General Usage
-
 ### Adding a connection
 
 ### Selecting the active connection
