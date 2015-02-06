@@ -10,5 +10,5 @@
 
 [Naming a result set](Naming-a-result-set)
 
-### Using parameters
+[Using parameters](Using-parameters)
 
