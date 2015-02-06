@@ -1,4 +1,5 @@
 ### Adding a connection
+![](addconnection.gif)
 
 ### Selecting the active connection
 
