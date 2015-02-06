@@ -1,6 +1,7 @@
 
 
 [Managing connections](Managing-connections)
+
 [Selecting the active connection](Selecting-active-connection)
 
 
