@@ -8,7 +8,7 @@
 
 [Running a sheet as a script](Running-as-a-script)
 
-### Naming a result
+[Naming a result set](Naming-a-result-set)
 
 ### Using parameters
 
