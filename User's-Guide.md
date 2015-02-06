@@ -6,7 +6,7 @@
 
 [Running a single statement](Running-a-single-statement)
 
-### Running a sheet as a script
+[Running a sheet as a script](Running-as-a-script)
 
 ### Naming a result
 
