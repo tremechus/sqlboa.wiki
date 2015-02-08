@@ -7,13 +7,13 @@ Example:
 `select * from artist where artistid = ?`
 
 **:id**  
-Substitute a named parameter.  The same named parameter can be used in a statement but the value will only be prompted for once and the value shared for all occurrences of the parameter.  
+Substitute a named parameter.  The parameter will look up previous values used for this name in the current sheet.  
 Example:
 
 `select * from artist where artistid = :123`
 
 **\#id**  
-Global parameter.  This value will be pulled from a global map that is shared by all statements.  This simplifies using the same value across multiple statements.  
+Global parameter.  This value will be pulled from a global map that is shared by all sheets.  This simplifies using the same value across multiple sheets.  
 Example:
 
 `select * from artist where artistid = #123`
