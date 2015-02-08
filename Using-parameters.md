@@ -11,6 +11,7 @@ Substitute a named parameter.  The parameter will look up previous values used f
 Example:
 
 `select * from artist where artistid = :123`
+
 `select * from album where artistid = :123`
 
 In this case the parameter will use the param map associated with the current sheet, other sheets can and will have independent values for the same parameter name.
@@ -20,6 +21,7 @@ Global parameter.  This value will be pulled from a global map that is shared by
 Example:
 
 `select * from artist where artistid = #123`
+
 `select * from album where artistid = #123`
 
 In this case the param lookup will use the global param map that spans all sheets
